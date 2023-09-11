@@ -1,7 +1,7 @@
 # Windows Configuration
 
 ### Change Hostname
-Press `Windows+R` to get the Run box and type in `systempropertiescomputername` and click on Change. After changing the name click OK and then OK again. It will prompt you to restart, once the computer is restarted the hostname will be updated.
+Press `Windows+R` to get the Run box and type in `systempropertiescomputername` and hit Enter or press OK. Now click on Change. After changing the name click OK and then OK again. It will prompt you to restart, once the computer is restarted the hostname will be updated.
 
 ### Custom Network Settings
 Press `Windows+R` to get the Run box and type in `ncpa.cpl`. This will give you the network adapter settings. From here you can select an adapter you would like to configure to use and right click, and click on Properties. Click on `Internet Protocol Version 4 (TCP/IPV4)` and Properties. From here click on `Use the following IP address` and fill in the information. Then fill in the DNS server information and click OK.
