@@ -32,3 +32,5 @@ Using a CentOS 7 linux server to give out IP Addresses
 ### Remote Access
 Without any changes to the sshd_config file you should be able to ssh from another machine on the same network by using `ssh <user>@<IP Address or hostname>`.
 
+
+### END
