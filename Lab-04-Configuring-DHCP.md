@@ -66,6 +66,12 @@ To set a lease time we need to once again edit the `dhcpd.conf` file.
 
 We can do this by using the command `sudo vim /etc/dhcp/dhcpd.conf`
 
+Adding the lines:
+
+`default-lease-time 600;`
+
+`max-lease-time 7200;`
+
 Here is what that configuration file now looks like:
 
 ![image](https://github.com/benjamin-weatherill/SYS255/assets/36055231/cefa3f43-76ae-445e-8f54-72035f0e864e)
