@@ -1,7 +1,7 @@
 # Windows Server 2019 Configuration
 
 ### Set up network information
-Follow instructions for setting up the network from [Windows Setup](https://github.com/benjamin-weatherill/SYS255/wiki/Lab01-%E2%80%90-Virtual-Firewall-and-Windows-10-Configuration#custom-network-settings).
+Follow instructions for setting up the network from [Windows Setup](https://github.com/benjamin-weatherill/SYS255/wiki/Lab-01-%E2%80%90-Virtual-Firewall-and-Windows-10-Configuration).
 
 ### Server Manager
 Launch the Server Manager from the start menu.
@@ -70,7 +70,7 @@ We will create a domain admin user and a domain user with no privileges.
 
 ### Adding a computer to the domain
 1. Set the DNS of the computer to the IP Address of the domain server
-2. Follow the instructions to change the hostname [here](https://github.com/benjamin-weatherill/SYS255/wiki/Lab01-%E2%80%90-Virtual-Firewall-and-Windows-10-Configuration#change-hostname) but instead of changing the hostname change _Member of_ from Workgroup to Domain and put in the name of your domain.
+2. Follow the instructions to change the hostname [here](https://github.com/benjamin-weatherill/SYS255/wiki/Lab-01-%E2%80%90-Virtual-Firewall-and-Windows-10-Configuration#change-hostname) but instead of changing the hostname change _Member of_ from Workgroup to Domain and put in the name of your domain.
 3. You will be prompted for a domain admins credentials, enter them and press OK.
 4. You should be welcomed to the domain.
 5. Restart the computer.
