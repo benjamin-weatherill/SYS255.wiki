@@ -5,6 +5,7 @@ Welcome to my SYS255 wiki!
 - [Lab 02 ‐ DNS ADDS Role](https://github.com/benjamin-weatherill/SYS255/wiki/Lab-02-%E2%80%90-DNS---ADDS-Role)
 - [Lab 03 ‐ Linux Configuration](https://github.com/benjamin-weatherill/SYS255/wiki/Lab-03-%E2%80%90-Linux-Configuration)
 - [Lab 04 - Configuring DHCP](https://github.com/benjamin-weatherill/SYS255/wiki/Lab-04-Configuring-DHCP)
+- [Lab 05 ‐ AD‐DS ‐ Group Policy](https://github.com/benjamin-weatherill/SYS255/wiki/Lab-05-%E2%80%90-AD%E2%80%90DS-%E2%80%90-Group-Policy)
 
 
 ### Extra Work
