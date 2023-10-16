@@ -1,4 +1,6 @@
-# Lab07 - Server Core - Remote Administrator Tools
+# Lab 07 - Server Core - Remote Administrator Tools
+
+
 
 ### Initial Setup
 
@@ -6,40 +8,46 @@ Set the hostname, domain, and IP(Gateway and DNS)
 
 This can all be done using the command `sconfig`
 
+
+
 Select option _2_ to set the hostname, restart after applying.
+
+
 
 Select option _8_ to set the network configuration.
 
 1. Select 1 to use the network adapter
-  
+
 2. Select 1 again to set the ip
-  
-  1. Enter `s` for static IP
-    
-  2. Enter the IP `10.0.5.8`
-    
-  3. Enter the subnet mask of `255.255.255.0`
-    
-  4. Enter default gateway `10.0.5.2`
-    
+   
+   1. Enter `s` for static IP
+   
+   2. Enter the IP `10.0.5.8`
+   
+   3. Enter the subnet mask of `255.255.255.0`
+   
+   4. Enter default gateway `10.0.5.2`
+
 3. Select 2 to set the DNS
-  
-  1. Enter the ip of your dns server `10.0.5.6`
-    
+   
+   1. Enter the ip of your dns server `10.0.5.6`
+
 4. Select 4 to go back to the main menu
-  
+
 5. Select 1 to enter a domain
-  
-  1. Enter `D` for domain
-    
-  2. Enter your domain
-    
-  3. If you haven't changed the name, do it now with the prompt
-    
-  4. Else, restart
-    
-6. ![](https://i.imgur.com/hvZYcwu.png)
-  
+   
+   1. Enter `D` for domain 
+   
+   2. Enter your domain
+   
+   3. If you haven't changed the name, do it now with the prompt
+   
+   4. Else, restart
+
+6. 
+   ![](https://i.imgur.com/hvZYcwu.png)
+
+
 
 ### Setup AD -> FS
 
@@ -53,10 +61,17 @@ Find your server and clock OK
 
 ![](https://i.imgur.com/VCCF1bj.png)
 
+
+
 ### Updating structure on AD
 
 In AD Users and Computers:
+
+
+
 tbd
+
+
 
 ### Getting the file server up
 
@@ -64,9 +79,13 @@ Using Net Shell (netsh) to open the firewall for managing the File Server
 
 ![](https://i.imgur.com/dXn8gMV.png)
 
+
+
 Access the FSRM
 
 ![](https://i.imgur.com/5mEwnUm.png)
+
+
 
 Create a new Share using Server Manger
 
@@ -83,6 +102,10 @@ Choose the SMB Share - Quick option, then select the fs01 server
 Enter your name for the share
 
 ![](https://i.imgur.com/CphOU0g.png)
+
+
+
+
 
 ### Assigning a Drive Letter with Group Policy
 
@@ -106,3 +129,7 @@ Now you should have a new Drive Map:
 Screenshot showing that it worked!
 
 ![](https://i.imgur.com/QxDteGL.png)
+
+
+
+
