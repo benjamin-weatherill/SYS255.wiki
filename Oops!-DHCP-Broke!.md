@@ -119,6 +119,14 @@ Your DHCP should now work. To check, on your workstation run the commands:
 
 13. Select **Finish** to exit the **New Scope Wizard**.
 
+## Checking Leases via Powershell
+
+Using the commands listed [here](https://learn.microsoft.com/en-us/powershell/module/dhcpserver/?view=windowsserver2022-ps) and more specifically this command [`Get-DhcpServerv4Lease`](https://learn.microsoft.com/en-us/powershell/module/dhcpserver/get-dhcpserverv4lease?view=windowsserver2022-ps) I was able to display the leases given by the DHCP server.
+
+The command ran to get the leases is as follows: 
+
+`Get-DhcpServerv4Lease -ComputerName "fs01-benjamin" -ScopeId 10.0.5.0`
+
 
 
 ### END
