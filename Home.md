@@ -12,3 +12,4 @@ Welcome to my SYS255 wiki!
 ### Extra Work
 - [Securing SSH](https://github.com/benjamin-weatherill/SYS255/wiki/Securing-SSH)
 - [Linux Permissions](https://github.com/benjamin-weatherill/SYS255/wiki/Linux-File-Permissions)
+- [DHCP on Windows](https://github.com/benjamin-weatherill/SYS255/wiki/Oops!-DHCP-Broke!)
