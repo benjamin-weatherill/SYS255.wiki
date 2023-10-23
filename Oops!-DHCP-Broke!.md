@@ -2,7 +2,7 @@
 
 ---
 
-Used [this]([Install and configure DHCP Server on Windows Server | Microsoft Learn](https://learn.microsoft.com/en-us/windows-server/networking/technologies/dhcp/quickstart-install-configure-dhcp-server?tabs=powershell)) guide to set it up
+Used [this](https://learn.microsoft.com/en-us/windows-server/networking/technologies/dhcp/quickstart-install-configure-dhcp-server?tabs=powershell) guide to set it up
 
 Installing on fs01 (the file server) a Windows Server 2019
 
