@@ -1,18 +1,12 @@
 # Lab 07 - Server Core - Remote Administrator Tools
 
-
-
 ### Initial Setup
 
 Set the hostname, domain, and IP(Gateway and DNS)
 
 This can all be done using the command `sconfig`
 
-
-
 Select option _2_ to set the hostname, restart after applying.
-
-
 
 Select option _8_ to set the network configuration.
 
@@ -44,10 +38,7 @@ Select option _8_ to set the network configuration.
    
    4. Else, restart
 
-6. 
-   ![](https://i.imgur.com/hvZYcwu.png)
-
-
+6. ![](https://i.imgur.com/hvZYcwu.png)
 
 ### Setup AD -> FS
 
@@ -61,17 +52,11 @@ Find your server and clock OK
 
 ![](https://i.imgur.com/VCCF1bj.png)
 
-
-
 ### Updating structure on AD
 
 In AD Users and Computers:
 
-
-
 tbd
-
-
 
 ### Getting the file server up
 
@@ -79,13 +64,9 @@ Using Net Shell (netsh) to open the firewall for managing the File Server
 
 ![](https://i.imgur.com/dXn8gMV.png)
 
-
-
 Access the FSRM
 
 ![](https://i.imgur.com/5mEwnUm.png)
-
-
 
 Create a new Share using Server Manger
 
@@ -103,17 +84,21 @@ Enter your name for the share
 
 ![](https://i.imgur.com/CphOU0g.png)
 
-
-
-
-
 ### Assigning a Drive Letter with Group Policy
 
 Open the Group Policy Manger
 
-Right click where you want it and select `Create a GPO in this domain, and Link it here...`
+Right click on a Users OU and select `Create a GPO in this domain, and Link it here...`
 
 Enter a name for it e.g. `Users - Mapped Drives`
+
+Left click on it and make sure it is in the Users
+
+![](https://i.imgur.com/Lgt83Gs.png)
+
+Right click on the GPO and navigate to Drive Maps
+
+`User Configuration`->`Preferences`->`Windows Settings`->`Drive Maps` 
 
 ![](https://i.imgur.com/E6i4BGY.png)
 
@@ -123,13 +108,39 @@ Right click on `Drive Maps` and select `New`->`Mapped Drive`
 
 Fill out the information for the Share and select a drive letter
 
+Change the _Action:_ to `Create`
+
+Check the `Reconnect` option
+
+Head over the the _Common_ tab
+
+![](https://i.imgur.com/KdW9U9g.png)
+
+Make sure the two options shown are selected
+
+Click on `Targeting...`
+
+Select `New Item` and from the list `Security Group`
+
+![](https://i.imgur.com/ZKPKVdL.png)
+
+Click on the three dots on the right
+
+![](https://i.imgur.com/7Kbw1r6.png)
+
+Enter the group name and click `Check Names`
+
+![](https://i.imgur.com/yCEaThQ.png)
+
+Then select `OK`.
+
+
+
 Now you should have a new Drive Map:
-![](https://i.imgur.com/JBre6Ev.png)
+![](https://i.imgur.com/x7g5PBh.png)
+
+---
 
 Screenshot showing that it worked!
 
 ![](https://i.imgur.com/QxDteGL.png)
-
-
-
-
