@@ -1,4 +1,4 @@
-Welcome to my SYS255 wiki!
+Welcome to my SysAdmin wiki!
 
 ### Labs
 - [Lab 01 ‐ Virtual Firewall and Windows 10 Configuration](https://github.com/benjamin-weatherill/SYS255/wiki/Lab-01-%E2%80%90-Virtual-Firewall-and-Windows-10-Configuration)
@@ -7,6 +7,7 @@ Welcome to my SYS255 wiki!
 - [Lab 04 - Configuring DHCP](https://github.com/benjamin-weatherill/SYS255/wiki/Lab-04-Configuring-DHCP)
 - [Lab 05 ‐ AD‐DS ‐ Group Policy](https://github.com/benjamin-weatherill/SYS255/wiki/Lab-05-%E2%80%90-AD%E2%80%90DS-%E2%80%90-Group-Policy)
 - [Lab 07 - Server Core ‐ Remote Administrator Tools](https://github.com/benjamin-weatherill/SYS255/wiki/Lab-07-%E2%80%90-Server-Core-%E2%80%90-Remote-Administrator-Tools)
+- [Lab 08 -Apache Install and Configure](https://github.com/benjamin-weatherill/SYS255/wiki/Lab-08-%E2%80%90-Apache-Install-and-Configure)
 
 
 ### Extra Work
