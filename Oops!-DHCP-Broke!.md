@@ -32,6 +32,10 @@ Run the command exchanging the addresses for your prefered addresses and `[NAME]
 
 `Add-DhcpServerv4Scope -Name "[NAME]" -StartRange 10.0.5.100 -EndRange 10.0.5.150 -SubnetMask 255.255.255.0`
 
+You may need to run this command if your workstation does not have a default gateway.
+
+`Set-DhcpServerv4OptionValue -dnsserver 10.0.5.6 -dnsdomain ben.local -router 10.0.5.2`
+
 Your DHCP should now work. To check, on your workstation run the commands:
 
 `ipconfig /release`
