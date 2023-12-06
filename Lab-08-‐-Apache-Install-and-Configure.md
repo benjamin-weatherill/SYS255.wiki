@@ -16,9 +16,9 @@ To access the web server, it must be let out of the firewall.
 
 Either add ports 80/tcp and 443/tcp through the firewall or add the pre-defined services HTTP and HTTPS.
 
-`sudo firewall-cmd --add-service=HTTP --perminent`
+`sudo firewall-cmd --add-service=HTTP --permanent`
 
-`sudo firewall-cmd --add-service=HTTPS --perminent`
+`sudo firewall-cmd --add-service=HTTPS --permanent`
 
 To check use `firewall-cmd --list-all`
 
